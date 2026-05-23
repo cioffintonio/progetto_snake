@@ -32,10 +32,6 @@ A classic arcade Snake game developed entirely in \*\*C\*\* for Windows, playabl
 
 2\. Open the project in an IDE (CLion is recommended) or compile it via Windows terminal using GCC:
 
-```bash
-
-&#x20;  gcc main.c -o snake.exe
-
 3\. Run the generated snake.exe file inside your command prompt.
 
 
